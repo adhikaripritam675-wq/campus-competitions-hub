@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover campus competitions, find event details, and register for your next challenge."
+    />
+    <meta name="theme-color" content="#f7f8fc" />
+    <title>Campus Circuit — Find your next challenge</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="favicon.svg"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Campus Circuit home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M7 25.5 16.9 7l4 9.2 3.2-5.8L30 25.5H7Z" fill="currentColor" />
+            <path d="M7 29h22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span>campus<span class="brand-accent">circuit</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#events">Explore events</a>
+        <a href="#story">Our story</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z" />
+          </svg>
+          <span class="theme-label">Dark mode</span>
+        </button>
+        <a class="button button-small button-primary header-cta" href="#events">Find an event <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+      </div>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+        <a href="#events">Explore events</a>
+        <a href="#story">Our story</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> Your campus. Your moment.</p>
+          <h1 id="hero-title">Find your next<br /><span>big challenge.</span></h1>
+          <p class="hero-copy">From game day to game-changing ideas, discover the competitions that bring our campus together.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#events">Explore competitions <span aria-hidden="true">↘</span></a>
+            <a class="text-link hero-text-link" href="#past-events">See what you missed <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note">
+            <div class="avatar-stack" aria-hidden="true"><span>J</span><span>S</span><span>C</span><b>+</b></div>
+            <p><strong>One campus, endless ways to shine.</strong><br />Find a crew. Make a memory.</p>
+          </div>
+        </div>
+        <div class="hero-sticker" aria-label="Made for campus moments">
+          <span class="sticker-star" aria-hidden="true">✳</span>
+          <span>MAKE<br />SOME<br />NOISE</span>
+        </div>
+        <div class="hero-wave hero-wave-back" aria-hidden="true">
+          <svg viewBox="0 0 1440 240" preserveAspectRatio="none"><path d="M0 104c150 42 261 54 409 35 191-25 279-113 468-99 190 14 283 114 563 56v144H0V104Z" /></svg>
+        </div>
+        <div class="hero-wave hero-wave-front" aria-hidden="true">
+          <svg viewBox="0 0 1440 240" preserveAspectRatio="none"><path d="M0 142c192-87 344-75 520-28 173 46 259 59 425 16 172-45 295-99 495-39v149H0V142Z" /></svg>
+        </div>
+      </section>
+
+      <section class="event-section section-wrap" id="events" aria-labelledby="events-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> The campus calendar</p>
+            <h2 id="events-title">Pick your <span>playground.</span></h2>
+          </div>
+          <a class="text-link heading-link" href="#past-events">Browse past events <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="event-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter events by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All events <span class="filter-count" id="all-count">0</span></button>
+            <button class="filter-button" type="button" data-filter="sports" aria-pressed="false">Sports</button>
+            <button class="filter-button" type="button" data-filter="tech" aria-pressed="false">Tech &amp; coding</button>
+            <button class="filter-button" type="button" data-filter="culture" aria-pressed="false">Culture</button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
+            <span class="visually-hidden">Search events</span>
+            <input id="event-search" type="search" placeholder="Find an event..." autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <p class="results-label" id="results-label" aria-live="polite"></p>
+        <div class="event-grid" id="event-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>No events found</h3>
+          <p>Try a different search or category.</p>
+          <button class="text-link reset-filters" type="button">Clear filters <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="demo-note"><span aria-hidden="true">✳</span> Sample events for this project demo. Official dates and registration links can be added by your college organizers.</p>
+      </section>
+
+      <section class="past-section" id="past-events" aria-labelledby="past-title">
+        <div class="section-wrap past-wrap">
+          <div class="past-heading">
+            <div>
+              <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> The good times archive</p>
+              <h2 id="past-title">This is how<br /><span>we do it.</span></h2>
+            </div>
+            <p class="past-intro">Big wins, brave first tries, and the moments that became campus legend. Take a look back at the energy we made together.</p>
+          </div>
+          <div class="history-list" id="history-list"></div>
+          <a class="history-link" href="#story">Every event has a story <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="past-orb past-orb-one" aria-hidden="true"></div>
+        <div class="past-orb past-orb-two" aria-hidden="true"></div>
+      </section>
+
+      <section class="story-section section-wrap" id="story" aria-labelledby="story-title">
+        <div class="story-mark" aria-hidden="true">✳</div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> More than a calendar</p>
+          <h2 id="story-title">The best part of college<br />is <span>showing up.</span></h2>
+          <p>Campus Circuit brings every competition into one place—so you can find your people, try something new, and make your mark.</p>
+        </div>
+        <a class="button button-dark" href="#events">Find your thing <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Campus Circuit home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none"><path d="M7 25.5 16.9 7l4 9.2 3.2-5.8L30 25.5H7Z" fill="currentColor" /><path d="M7 29h22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /></svg>
+        </span>
+        <span>campus<span class="brand-accent">circuit</span></span>
+      </a>
+      <p>Made for the moments that make campus.</p>
+      <a class="footer-top" href="#" aria-label="Back to top">Back to top ↑</a>
+    </footer>
+
+    <dialog class="registration-dialog" id="registration-dialog" aria-labelledby="dialog-title">
+      <form class="registration-form" id="registration-form">
+        <button class="dialog-close" type="button" aria-label="Close registration form">×</button>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> You in?</p>
+        <h2 id="dialog-title">Save your <span>spot.</span></h2>
+        <p class="dialog-event" id="dialog-event"></p>
+        <p class="form-demo-note">Demo only: this form saves on this device and does not send your details to organizers.</p>
+        <label for="participant-name">Your name</label>
+        <input id="participant-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="e.g. Alex Morgan" />
+        <label for="participant-email">College email</label>
+        <input id="participant-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@college.edu" />
+        <button class="button button-primary submit-button" type="submit">Register for this event <span aria-hidden="true">↗</span></button>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
