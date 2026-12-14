@@ -149,7 +149,7 @@ function setTheme(theme) {
   const isDark = theme === "dark";
   themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
   themeToggle.querySelector(".theme-label").textContent = `${isDark ? "Light" : "Dark"} mode`;
-  document.querySelector('meta[name="theme-color"]').content = isDark ? "#12131b" : "#f7f8fc";
+  document.querySelector('meta[name="theme-color"]').content = isDark ? "#12131b" : "#fffef9";
 }
 
 function showToast(message) {

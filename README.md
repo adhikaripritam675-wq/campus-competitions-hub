@@ -9,7 +9,7 @@ Open `index.html` in a browser. The site uses plain HTML, CSS, and JavaScript; t
 ## Features
 
 - Search and filter sample sports, coding, and culture events.
-- Animated hero waves, with reduced-motion support.
+- White-and-sunshine-yellow light theme, animated hero waves, and subtle entrance/float motion with reduced-motion support.
 - Persistent dark/light mode.
 - Event history archive.
 - Demo registration form that stores entries in the current browser's local storage.
